@@ -1,4 +1,4 @@
-# BL/GL Entertainment & OST Serverless Data Lakehouse (AWS)
+#THAI BL/GL Entertainment & OST Serverless Data Lakehouse (AWS)
 ![BL/GL OST Data Lakehouse Banner](WhatsApp%20Image%202026-12-10%20at%2018.36.13.jpg)
 
 An end-to-end medallion-architecture data engineering pipeline built on **Python**, **Amazon S3**, **AWS Glue Data Catalog**, and **Amazon Athena** to ingest, validate, enrich, and analyze engagement metrics for Boys' Love (BL) and Girls' Love (GL) series episodes, trailers, and official soundtracks (OSTs).
