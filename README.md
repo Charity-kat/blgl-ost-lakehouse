@@ -6,7 +6,7 @@ An end-to-end medallion-architecture data engineering pipeline built on **Python
 ## Architecture Overview
 
 ```mermaid
-flowchart LR
+flowchart TD
     A[Ingestion Feed] --> B[ingest_ost.py]
     B --> C[Bronze - S3 raw/]
     B --> D[Quarantine - S3 quarantine/]
@@ -15,12 +15,11 @@ flowchart LR
     F --> G[Athena Gold View]
     G --> H[Dashboard]
 
-    style A fill:#ffdde1,stroke:#ff6b9d,stroke-width:2px
-    style B fill:#dbeafe,stroke:#3b82f6,stroke-width:2px
-    style C fill:#fef3c7,stroke:#f59e0b,stroke-width:2px
-    style D fill:#fee2e2,stroke:#ef4444,stroke-width:2px
-    style E fill:#dcfce7,stroke:#22c55e,stroke-width:2px
-    style F fill:#e0e7ff,stroke:#6366f1,stroke-width:2px
-    style G fill:#f3e8ff,stroke:#a855f7,stroke-width:2px
-    style H fill:#ccfbf1,stroke:#14b8a6,stroke-width:2px
-```
+    style A fill:#ff6b9d,stroke:#c9184a,stroke-width:2px,color:#ffffff
+    style B fill:#3b82f6,stroke:#1e40af,stroke-width:2px,color:#ffffff
+    style C fill:#f59e0b,stroke:#92400e,stroke-width:2px,color:#ffffff
+    style D fill:#ef4444,stroke:#7f1d1d,stroke-width:2px,color:#ffffff
+    style E fill:#22c55e,stroke:#14532d,stroke-width:2px,color:#ffffff
+    style F fill:#6366f1,stroke:#312e81,stroke-width:2px,color:#ffffff
+    style G fill:#a855f7,stroke:#581c87,stroke-width:2px,color:#ffffff
+    style H fill:#14b8a6,stroke:#134e4a,stroke-width:2px,color:#ffffff
